@@ -1,0 +1,107 @@
+# trend_tracker settings. Edit topics here; no code changes needed.
+#
+# Each topic:
+#   label:       name shown in tables and charts
+#   phrases:     exact phrases, combined with OR, matched in title or abstract
+#   arxiv_cats:  arXiv categories to search in (combined with OR). Leave out to
+#                search all of arXiv. The share is computed against all papers
+#                in these same categories.
+#   deal_topic:  matching value in the "Topic" column of data/raw/deals.csv.
+#                Leave out if no deal category fits (the topic is then charted
+#                and classified by papers only).
+
+window:
+  start: "2023-01"
+  end: "2026-11"
+
+analysis:
+  recent_months: 12        # "recent" = last 12 months of the window, compared with the 12 before
+  rising_ratio: 1.2        # share up 20%+ counts as rising, down 20%+ (ratio < 1/1.2) as declining
+  min_recent_deals: 2      # deals need at least this many in the recent period to count as rising
+  max_lag_months: 12       # lead-lag search range, in months
+
+topics:
+  # ---------- Core AI topics (categories match the arXiv Trends analysis) ----------
+  llm:
+    label: "LLMs"
+    phrases: ["large language model", "large language models", "LLM", "LLMs"]
+    arxiv_cats: [cs.AI, cs.LG, cs.CL, stat.ML]
+    deal_topic: "Frontier & foundation model labs"
+
+  vlm:
+    label: "VLMs / multimodal"
+    phrases: ["vision-language model", "vision-language models", "VLM", "multimodal large language model", "MLLM"]
+    arxiv_cats: [cs.AI, cs.LG, cs.CL, cs.CV, stat.ML]
+    deal_topic: "Frontier & foundation model labs"
+
+  reasoning:
+    label: "Reasoning and test-time compute"
+    phrases: ["chain-of-thought", "test-time compute", "test-time scaling", "reasoning model", "reasoning models"]
+    arxiv_cats: [cs.AI, cs.LG, cs.CL, stat.ML]
+    deal_topic: "Frontier & foundation model labs"
+
+  rl:
+    label: "Reinforcement learning"
+    phrases: ["reinforcement learning", "policy optimization", "RLHF"]
+    arxiv_cats: [cs.AI, cs.LG, cs.CL, cs.RO, stat.ML]
+
+  # Imitation learning and inverse RL merged: both learn from expert demonstrations
+  # (copy the actions, or infer the reward behind them), and inverse RL alone was too small to read.
+  imitation_learning:
+    label: "Imitation learning & inverse RL"
+    phrases: ["imitation learning", "behavior cloning", "learning from demonstration", "learning from demonstrations",
+              "inverse reinforcement learning", "reward learning"]
+    arxiv_cats: [cs.AI, cs.LG, cs.RO, stat.ML]
+    deal_topic: "Robotics & embodied AI"
+
+  agents:
+    label: "Agents"
+    phrases: ["LLM agent", "LLM agents", "AI agent", "AI agents", "multi-agent", "agentic", "tool use"]
+    arxiv_cats: [cs.AI, cs.LG, cs.CL, stat.ML]
+    deal_topic: "Enterprise & consumer AI apps"
+
+  diffusion:
+    label: "Diffusion / generative media"
+    phrases: ["diffusion model", "diffusion models", "video generation", "image generation"]
+    arxiv_cats: [cs.AI, cs.LG, cs.CV, stat.ML]
+    deal_topic: "World models & generative media"
+
+  synthetic_data:
+    label: "Synthetic data"
+    phrases: ["synthetic data", "data generation", "data curation"]
+    arxiv_cats: [cs.AI, cs.LG, cs.CL, stat.ML]
+    deal_topic: "AI infrastructure & tools"
+
+  anomaly_detection:
+    label: "Anomaly detection (declining control)"
+    phrases: ["anomaly detection", "out-of-distribution detection"]
+    arxiv_cats: [cs.AI, cs.LG, cs.CL, stat.ML]
+
+  efficient_models:
+    label: "Efficient models (counter-signal)"
+    phrases: ["knowledge distillation", "small language model", "small language models", "model compression", "efficient inference", "KV cache"]
+    arxiv_cats: [cs.AI, cs.LG, cs.CL, stat.ML]
+
+  # ---------- Candidate next-wave topics ----------
+  world_models:
+    label: "World models"
+    phrases: ["world model", "world models", "world action model", "world action models"]
+    arxiv_cats: [cs.AI, cs.LG, cs.CL, cs.CV, cs.RO, stat.ML]
+    deal_topic: "World models & generative media"
+
+  robot_foundation_models:
+    label: "Robot foundation models"
+    phrases: ["vision-language-action", "robot foundation model", "generalist robot policy", "humanoid robot"]
+    arxiv_cats: [cs.AI, cs.LG, cs.CV, cs.RO]
+    deal_topic: "Robotics & embodied AI"
+
+  ai_for_science:
+    label: "AI for science"
+    phrases: ["materials discovery", "drug discovery", "protein design", "molecular generation"]
+    # No category filter: much of this work is posted outside cs.*
+    deal_topic: "AI for science"
+
+  photonics_interconnect:
+    label: "Photonics and interconnect"
+    phrases: ["co-packaged optics", "silicon photonics", "optical interconnect", "photonic computing"]
+    deal_topic: "Chips, photonics & compute hardware"

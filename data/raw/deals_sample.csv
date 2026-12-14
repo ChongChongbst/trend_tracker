@@ -1,0 +1,22 @@
+Date,Company,Investor,Vehicle,Round,"Round size ($M, whole round)",Role,Topic,Subtopic,What it does,Source,Confidence
+2023-03,Example Lab A,Nvidia,NVentures,Series B,300,Participant,Frontier & foundation model labs,Frontier lab,MADE-UP SAMPLE ROW,made-up sample,Low
+2023-09,Example Lab B,Google,Google (direct),Strategic,500,Lead,Frontier & foundation model labs,Frontier lab,MADE-UP SAMPLE ROW,made-up sample,Low
+2024-06,Example Lab A,Nvidia,NVentures,Series C,800,Participant,Frontier & foundation model labs,Frontier lab,MADE-UP SAMPLE ROW,made-up sample,Low
+2025-04,Example Lab C,Nvidia,Nvidia (direct),Series A,120,Participant,Frontier & foundation model labs,Reasoning,MADE-UP SAMPLE ROW,made-up sample,Low
+2025-04,Example Lab C,Google,GV,Series A,120,Participant,Frontier & foundation model labs,Reasoning,MADE-UP SAMPLE ROW (same round as previous row: counted once),made-up sample,Low
+2023-11,Example Robotics A,Nvidia,NVentures,Series A,60,Participant,Robotics & embodied AI,Humanoids,MADE-UP SAMPLE ROW,made-up sample,Low
+2025-02,Example Robotics B,Nvidia,NVentures,Series B,400,Participant,Robotics & embodied AI,Robot foundation models,MADE-UP SAMPLE ROW,made-up sample,Low
+2026-03,Example Robotics C,Google,CapitalG,Series B,250,Participant,Robotics & embodied AI,Robot foundation models,MADE-UP SAMPLE ROW,made-up sample,Low
+2026-08,Example Robotics B,Nvidia,NVentures,Series C,600,Participant,Robotics & embodied AI,Robot foundation models,MADE-UP SAMPLE ROW,made-up sample,Low
+2024-02,Example Apps A,Nvidia,NVentures,Series A,40,Participant,Enterprise & consumer AI apps,Agents,MADE-UP SAMPLE ROW,made-up sample,Low
+2025-07,Example Apps B,Google,GV,Series B,90,Lead,Enterprise & consumer AI apps,Agents,MADE-UP SAMPLE ROW,made-up sample,Low
+2024-05,Example Media A,Nvidia,NVentures,Series A,50,Participant,World models & generative media,Video generation,MADE-UP SAMPLE ROW,made-up sample,Low
+2025-10,Example World A,Nvidia,Nvidia (direct),Seed,100,Participant,World models & generative media,World models,MADE-UP SAMPLE ROW,made-up sample,Low
+2026-05,Example World B,Google,Google (direct),Series A,230,Participant,World models & generative media,World models,MADE-UP SAMPLE ROW,made-up sample,Low
+2026-09,Example World A,Nvidia,NVentures,Series A,300,Participant,World models & generative media,World models,MADE-UP SAMPLE ROW,made-up sample,Low
+2024-08,Example Infra A,Nvidia,NVentures,Series B,150,Participant,AI infrastructure & tools,Data,MADE-UP SAMPLE ROW,made-up sample,Low
+2025-12,Example Infra B,Nvidia,NVentures,Series A,70,Participant,AI infrastructure & tools,Inference,MADE-UP SAMPLE ROW,made-up sample,Low
+2024-10,Example Science A,Google,GV,Series A,80,Participant,AI for science,Drug discovery,MADE-UP SAMPLE ROW,made-up sample,Low
+2026-01,Example Science B,Nvidia,NVentures,Seed,30,Participant,AI for science,Materials,MADE-UP SAMPLE ROW,made-up sample,Low
+2025-03,Example Photonics A,Nvidia,NVentures,Series B,200,Participant,"Chips, photonics & compute hardware",Photonics,MADE-UP SAMPLE ROW,made-up sample,Low
+2026-06,Example Photonics B,Google,Google (direct),Series C,350,Participant,"Chips, photonics & compute hardware",Interconnect,MADE-UP SAMPLE ROW,made-up sample,Low

@@ -1,0 +1,29 @@
+topic,label,source,share_previous,share_recent,paper_ratio,papers,deal_category,deals_previous,deals_recent,deals,group
+llm,LLMs,arxiv,3228.7,3261.7,1.01,flat,Frontier & foundation model labs,10.0,7.0,falling,Neither rising
+llm,LLMs,openalex,70.8,109.1,1.54,rising,Frontier & foundation model labs,10.0,7.0,falling,Research before money: watch for deals
+vlm,VLMs / multimodal,arxiv,623.6,737.3,1.18,flat,Frontier & foundation model labs,10.0,7.0,falling,Neither rising
+vlm,VLMs / multimodal,openalex,8.9,14.2,1.59,rising,Frontier & foundation model labs,10.0,7.0,falling,Research before money: watch for deals
+reasoning,Reasoning and test-time compute,arxiv,372.4,330.4,0.89,flat,Frontier & foundation model labs,10.0,7.0,falling,Neither rising
+reasoning,Reasoning and test-time compute,openalex,4.2,5.9,1.42,rising,Frontier & foundation model labs,10.0,7.0,falling,Research before money: watch for deals
+rl,Reinforcement learning,arxiv,855.2,926.8,1.08,flat,,,,,Papers only: flat
+rl,Reinforcement learning,openalex,37.0,36.8,0.99,flat,,,,,Papers only: flat
+imitation_learning,Imitation learning & inverse RL,arxiv,125.1,113.4,0.91,flat,Robotics & embodied AI,4.0,6.0,rising,Money before research: candidate
+imitation_learning,Imitation learning & inverse RL,openalex,2.0,2.3,1.13,flat,Robotics & embodied AI,4.0,6.0,rising,Money before research: candidate
+agents,Agents,arxiv,1141.2,1980.0,1.74,rising,Enterprise & consumer AI apps,6.0,3.0,falling,Research before money: watch for deals
+agents,Agents,openalex,219.2,206.1,0.94,flat,Enterprise & consumer AI apps,6.0,3.0,falling,Neither rising
+diffusion,Diffusion / generative media,arxiv,743.7,581.9,0.78,declining,World models & generative media,3.0,9.0,rising,Money before research: candidate
+diffusion,Diffusion / generative media,openalex,17.0,15.3,0.9,flat,World models & generative media,3.0,9.0,rising,Money before research: candidate
+synthetic_data,Synthetic data,arxiv,290.2,225.3,0.78,declining,AI infrastructure & tools,8.0,3.0,falling,Neither rising
+synthetic_data,Synthetic data,openalex,12.4,12.7,1.02,flat,AI infrastructure & tools,8.0,3.0,falling,Neither rising
+anomaly_detection,Anomaly detection (declining control),arxiv,130.3,99.4,0.76,declining,,,,,Papers only: declining
+anomaly_detection,Anomaly detection (declining control),openalex,17.6,15.7,0.89,flat,,,,,Papers only: flat
+efficient_models,Efficient models (counter-signal),arxiv,224.9,260.7,1.16,flat,,,,,Papers only: flat
+efficient_models,Efficient models (counter-signal),openalex,6.7,8.7,1.29,rising,,,,,Papers only: rising
+world_models,World models,arxiv,60.3,206.5,3.42,rising,World models & generative media,3.0,9.0,rising,Both rising: current trend
+world_models,World models,openalex,1.0,4.0,3.85,rising,World models & generative media,3.0,9.0,rising,Both rising: current trend
+robot_foundation_models,Robot foundation models,arxiv,76.4,199.2,2.61,rising,Robotics & embodied AI,4.0,6.0,rising,Both rising: current trend
+robot_foundation_models,Robot foundation models,openalex,1.8,3.6,2.0,rising,Robotics & embodied AI,4.0,6.0,rising,Both rising: current trend
+ai_for_science,AI for science,arxiv,29.8,22.4,0.75,declining,AI for science,4.0,3.0,falling,Neither rising
+ai_for_science,AI for science,openalex,13.2,13.0,0.99,flat,AI for science,4.0,3.0,falling,Neither rising
+photonics_interconnect,Photonics and interconnect,arxiv,7.4,6.5,0.88,flat,"Chips, photonics & compute hardware",3.0,4.0,rising,Money before research: candidate
+photonics_interconnect,Photonics and interconnect,openalex,1.6,1.5,0.96,flat,"Chips, photonics & compute hardware",3.0,4.0,rising,Money before research: candidate

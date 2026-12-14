@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+.pytest_cache/
+data/cache/*
+!data/cache/.gitkeep
+.DS_Store
+
+# Kept private for now
+CLAUDE.md
+data/raw/deals.csv
+.env
+.env.*
